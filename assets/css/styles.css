@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    font-family: Roboto;
+    background-color: #F9F9F9;
+}
+.menu {
+    display: flex;
+    height: 56px;
+    align-items: center;
+    background-color: white;
+}
+
+.left {
+    margin-left: 24px;
+    display: flex;
+    height: 24px;
+    gap: 32px;
+    align-items: center;
+}
+
+#barra {
+    width: 24px;
+    height: 24px;
+}
+
+#logo {
+    width: 90px;
+    height: 20px;
+}
+
+.center {
+    width: 404px;
+    height: 40px;
+    border: 1px solid #CCCCCC;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.contorno-lupa {
+    width: 57px;
+    height: 40px;
+    border-left: 1px solid #CCCCCC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F8F8F8;
+}
+
+.contorno-lupa img{
+    height: 24px;
+    width: 24px;
+}
+
+.right{
+    margin-right: 24px;
+    display: flex;
+    height: 34px;
+    gap: 24px;
+    align-items: center;
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.video {
+    margin-left: 75px;
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#stream{
+    width: 952px;
+    height: 537px;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+.actions{
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    height: 42px;
+}
+
+.infos {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 160px;
+    font-size: 14px;
+}
+
+.infos img {
+    width: 42px;
+    height: 42px;
+    margin-right: 12px;
+}
+
+button {
+    width: 159px;
+    height: 40px;
+    font-size: 14px;
+    background-color: #CC0000;
+    color: white;
+    border-radius: 2px;
+    border-color: #CC0000;
+}
+
+.like, .share, .download{
+    display: flex;
+    align-items: center;
+    height: 24px;
+    font-size: 14px;
+}
+
+.like img, .share img, .download img {
+    margin-right: 8px;
+}
+
+h2 {
+    font-size: 14px;
+}
+
+.description {
+    font-size: 14px;
+    width: 510px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-right: 16px;
+    margin-top: 28px;
+}
+
+.suggestion {
+    display: flex;
+    width: 372px;
+    height: 90px;
+    gap: 16px;
+}
+
+.suggestion p {
+    font-size: 12px;
+    margin: 0px;
+}
+
+.suggestion h2 {
+    margin-bottom: 8px;
+    margin-top: 0px;
+}
+.details {
+    display: flex;
+    flex-direction: column;
+}
